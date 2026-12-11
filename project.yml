@@ -1,0 +1,22 @@
+name: AFMInspector
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "27.0"
+targets:
+  AFMInspector:
+    type: application
+    platform: iOS
+    sources:
+      - AFMInspector
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.afminspector
+        PRODUCT_NAME: AFMInspector
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "AFM Inspector"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIStatusBarHidden: NO
+        CODE_SIGNING_ALLOWED: NO
